@@ -1,0 +1,139 @@
+================================================================================
+PCA and t-SNE Analysis Summary Report
+================================================================================
+
+DATASET INFORMATION
+--------------------------------------------------------------------------------
+Total sentences: 30
+Embedding dimensions: 1536
+Categories:
+  - L: 10 sentences
+  - H: 10 sentences
+  - N: 10 sentences
+
+PCA ANALYSIS
+--------------------------------------------------------------------------------
+Variance Explained:
+  PC1: 11.42%
+  PC2: 7.77%
+  PC3: 6.50%
+  Cumulative: 25.70%
+
+Silhouette Score: 0.1326
+
+t-SNE ANALYSIS
+--------------------------------------------------------------------------------
+Perplexity 5: Silhouette Score = -0.0298
+Perplexity 10: Silhouette Score = -0.0871
+Perplexity 20: Silhouette Score = 0.0156
+
+BEST CLUSTERED SENTENCES (Top 3 per category)
+================================================================================
+
+PCA
+--------------------------------------------------------------------------------
+
+Love (L):
+  1. [Score: 0.4910]
+     You make every ordinary day feel like a beautiful adventure.
+  2. [Score: 0.4837]
+     Holding you feels like prayer answered, peace found, storm quieted.
+  3. [Score: 0.4642]
+     Forever sounds realistic when I imagine it holding your hand.
+
+Half-hearted (H):
+  1. [Score: 0.3652]
+     Why meet your parents now? Things are still super casual.
+  2. [Score: 0.2822]
+     Can we skip tonight? The game and friends already planned.
+  3. [Score: 0.2697]
+     I'm just busy lately; you know how work gets, right.
+
+Neutral (N):
+  1. [Score: 0.1603]
+     You deserve the best, and I’m still figuring things out.
+  2. [Score: 0.0775]
+     I care about us, unsure what that should look like.
+  3. [Score: -0.0456]
+     I’m happy we’re together, let’s not define everything too quickly.
+
+tSNE_perplexity_5
+--------------------------------------------------------------------------------
+
+Love (L):
+  1. [Score: 0.1150]
+     I love your courage, kindness, and jokes that rescue Mondays.
+  2. [Score: 0.0678]
+     You make every ordinary day feel like a beautiful adventure.
+  3. [Score: 0.0586]
+     Your laugh is music that rewrites my heart's favorite playlist.
+
+Half-hearted (H):
+  1. [Score: 0.1093]
+     I'm just busy lately; you know how work gets, right.
+  2. [Score: 0.0689]
+     Of course I care, just not into heavy relationship talks.
+  3. [Score: 0.0405]
+     I like you, but I need space to focus myself.
+
+Neutral (N):
+  1. [Score: 0.2030]
+     Being with you feels right, most days, in different ways.
+  2. [Score: 0.1734]
+     I love the moments we share, whatever they might mean.
+  3. [Score: 0.1676]
+     You deserve the best, and I’m still figuring things out.
+
+tSNE_perplexity_10
+--------------------------------------------------------------------------------
+
+Love (L):
+  1. [Score: 0.2321]
+     With you, home exists wherever our hands decide to intertwine.
+  2. [Score: 0.2112]
+     You make every ordinary day feel like a beautiful adventure.
+  3. [Score: 0.2030]
+     I fall for you deeper with every sunrise and smile.
+
+Half-hearted (H):
+  1. [Score: 0.0040]
+     I text back late because nights are when I'm free.
+  2. [Score: -0.1982]
+     You're great, but I'm not ready to give anything serious.
+  3. [Score: -0.2637]
+     Why meet your parents now? Things are still super casual.
+
+Neutral (N):
+  1. [Score: 0.1085]
+     You make me better, or maybe I just notice more.
+  2. [Score: 0.0607]
+     I miss you sometimes, especially when plans change at night.
+  3. [Score: 0.0496]
+     I love the moments we share, whatever they might mean.
+
+tSNE_perplexity_20
+--------------------------------------------------------------------------------
+
+Love (L):
+  1. [Score: 0.2879]
+     Holding you feels like prayer answered, peace found, storm quieted.
+  2. [Score: 0.2338]
+     I love your courage, kindness, and jokes that rescue Mondays.
+  3. [Score: 0.2336]
+     I fall for you deeper with every sunrise and smile.
+
+Half-hearted (H):
+  1. [Score: 0.2407]
+     You're great, but I'm not ready to give anything serious.
+  2. [Score: 0.2242]
+     Why meet your parents now? Things are still super casual.
+  3. [Score: 0.2221]
+     Of course I care, just not into heavy relationship talks.
+
+Neutral (N):
+  1. [Score: 0.0046]
+     You deserve the best, and I’m still figuring things out.
+  2. [Score: -0.0144]
+     Let’s take things slowly, so we don’t ruin something good.
+  3. [Score: -0.1425]
+     I’m happy we’re together, let’s not define everything too quickly.
